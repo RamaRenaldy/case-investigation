@@ -26,7 +26,7 @@ if not st.session_state.authenticated:
         placeholder="Masukkan Jawaban Anda..."
     )
 
-    if st.button("ACCESS EVIDENCE"):
+    if st.button("BUKA AKSES"):
         if entered.strip().upper() == PASSWORD:
             st.session_state.authenticated = True
             st.success("SELAMAT ANDA BERHASIL MASUK HAHAHAHA")
