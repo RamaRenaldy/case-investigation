@@ -23,7 +23,7 @@ if not st.session_state.authenticated:
     entered = st.text_input(
         "Masukkan Password",
         type="password",
-        placeholder="Masukkan Jawaban Anda..."
+        placeholder="Masukkan Password dari Clue Sebelumnya..."
     )
 
     if st.button("BUKA AKSES"):
