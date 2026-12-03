@@ -21,7 +21,7 @@ if not st.session_state.authenticated:
     )
 
     entered = st.text_input(
-        "Authentication Key",
+        "Masukkan Password",
         type="password",
         placeholder="Masukkan Jawaban Anda..."
     )
@@ -33,6 +33,7 @@ if not st.session_state.authenticated:
             st.rerun()
         else:
             st.error("ACCESS DENIED.")
+            st.error("Lihat File Pass dan Word di Clue Sebelumnya.")
 
 else:
     st.success("ACCESS GRANTED")
